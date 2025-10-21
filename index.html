@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SafeCode — Snippets • AI Checks • Site Orders</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top">SafeCode</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#interest">Vote</a>
+        <a class="cta" href="#notify">Get Early Access</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <h1>Buy & Sell Secure Code Snippets. Order Websites with Confidence.</h1>
+      <p class="lead">
+        A marketplace for vetted snippets, scam-protection tips, and AI code verification.
+        Plus, an easy way for business owners to order websites from trusted developers.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn primary" href="#notify">Get Early Access</a>
+        <a class="btn ghost" href="#about">Learn More</a>
+      </div>
+    </section>
+
+    <!-- VALUE PROPS -->
+    <section id="about" class="container cards">
+      <article class="card">
+        <h3>Marketplace</h3>
+        <p>Developers buy/sell small, reusable, peer-reviewed snippets. We take a fair commission.</p>
+      </article>
+      <article class="card">
+        <h3>Subscriptions</h3>
+        <p>Free scam-protection basics & AI code-checks. Upgrade for advanced detection & tooling.</p>
+      </article>
+      <article class="card">
+        <h3>Website Ordering</h3>
+        <p>Business owners get matched to vetted devs. Clear scope, timelines, and service fees.</p>
+      </article>
+    </section>
+
+    <!-- INTEREST POLL -->
+    <section id="interest" class="container interest">
+      <h2>Would you use this?</h2>
+      <p class="muted">Tell us if you’re interested. We’ll keep this transparent.</p>
+
+      <div class="vote-actions">
+        <button id="btn-yes" class="btn primary">Yes, I’m interested</button>
+        <button id="btn-no" class="btn danger">Not interested</button>
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <div class="label">Interested</div>
+          <div class="bar-wrap">
+            <div id="bar-yes" class="bar yes" style="width:0%"></div>
+          </div>
+          <div class="pct" id="pct-yes">0%</div>
+        </div>
+        <div class="result-row">
+          <div class="label">Not interested</div>
+          <div class="bar-wrap">
+            <div id="bar-no" class="bar no" style="width:0%"></div>
+          </div>
+          <div class="pct" id="pct-no">0%</div>
+        </div>
+        <div class="totals">
+          <span id="count-yes">0</span> yes • <span id="count-no">0</span> no • <span id="count-total">0</span> votes total
+        </div>
+        <p class="hint">
+          You can change your vote anytime; we’ll update the counts.
+        </p>
+      </div>
+    </section>
+
+    <!-- NOTIFY / EMAIL CAPTURE -->
+    <section id="notify" class="container notify">
+      <h2>Get notified when we launch</h2>
+      <p class="muted">We’re aiming for a strong early access cohort. Drop your email—no spam, ever.</p>
+
+      <form id="email-form" class="email-form" novalidate>
+        <input id="email-input" type="email" placeholder="you@company.com" aria-label="Email address" required />
+        <button class="btn primary" type="submit">Notify Me</button>
+      </form>
+      <p id="email-feedback" class="feedback" role="status" aria-live="polite"></p>
+
+      <div class="conversion">
+        <h3>Live Early Access Conversion</h3>
+        <p class="muted">Share of signups vs. total votes (goal: 10%).</p>
+        <div class="bar-wrap tall">
+          <div id="bar-conv" class="bar conv" style="width:0%"></div>
+        </div>
+        <div class="conv-nums">
+          <span id="conv-value">0%</span> • <span id="email-count">0</span> signups
+        </div>
+        <button id="export-csv" class="btn ghost small" type="button">Export Emails (CSV)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> SafeCode. All rights reserved.</small>
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#interest">Vote</a>
+        <a href="#notify">Early Access</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
